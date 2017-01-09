@@ -1,5 +1,5 @@
 Welcome to the LinuX--Centos-7-Configuration-documents- wiki!
-
+https://www.linuxhelp.com/how-to-configure-high-availability-linux-cluster-with-pacemaker-in-centos/#content-anchor
 How to configure High Availability Linux Cluster with Pacemaker in CentOS
 how-to-configure-high-availability-linux-cluster-with-pacemaker-in-centos
 To configure High Availability Linux Cluster with Pacemaker in CentOS
